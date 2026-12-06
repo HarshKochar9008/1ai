@@ -20,8 +20,8 @@
     "postcss": "^8.4.0"
   },
   "scripts": {
-    "dev": "node api.js && vite",
-    "build": "node api.js && tsc && vite build",
+    "dev": "node initiate && vite",
+    "build": "node initiate && tsc && vite build",
     "preview": "vite preview"
   }
 }
